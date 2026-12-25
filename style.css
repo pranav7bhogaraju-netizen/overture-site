@@ -216,3 +216,46 @@ footer a:hover { color: var(--text); }
 .release td { padding: 8px 6px; border-top: 1px solid var(--line); vertical-align: top; }
 .release td:first-child { white-space: nowrap; }
 @media (max-width: 700px) { br.wide { display: none; } }
+
+/* "See how" under each download, and the steps that appear when you download */
+.howto, .linklike {
+  background: none; border: 0; padding: 0; font: inherit; cursor: pointer; color: var(--accent2);
+  text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px;
+}
+.howto { font-size: 0.9rem; align-self: center; }
+.howto:hover, .linklike:hover { color: #fff; }
+#download .honest { margin-top: 24px; }
+dialog#guide {
+  width: min(680px, calc(100vw - 24px)); max-height: calc(100vh - 24px); padding: 0; border: 1px solid var(--line);
+  border-radius: 18px; background: var(--panel); color: var(--text); box-shadow: 0 40px 120px rgba(0, 0, 0, 0.7);
+}
+dialog#guide::backdrop { background: rgba(3, 5, 10, 0.72); backdrop-filter: blur(4px); }
+.guide-body { padding: 30px 32px 28px; position: relative; display: flex; flex-direction: column; gap: 14px; }
+.guide-body h2 { font-size: 1.5rem; margin: 0; padding-right: 36px; }
+.guide-close {
+  position: absolute; top: 14px; right: 14px; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line);
+  background: transparent; color: var(--dim); font-size: 1.5rem; line-height: 1; cursor: pointer;
+}
+.guide-close:hover { color: #fff; border-color: var(--accent); }
+.guide-started { margin: 0; color: var(--good); font-weight: 700; }
+.guide-steps { margin: 0; padding: 0; list-style: none; counter-reset: g; display: flex; flex-direction: column; gap: 12px; }
+.guide-steps li { position: relative; padding-left: 46px; color: #c9d3e6; min-height: 32px; }
+.guide-steps li::before {
+  counter-increment: g; content: counter(g); position: absolute; left: 0; top: -2px; width: 32px; height: 32px; border-radius: 50%;
+  display: grid; place-items: center; background: rgba(90, 176, 255, 0.15); color: var(--accent); font-weight: 800;
+}
+.guide-steps strong { color: var(--text); }
+.guide-note { margin: 12px 0 0; font-size: 0.9rem; color: var(--dim); }
+.guide-why { background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; font-size: 0.93rem; }
+.guide-why p { margin: 0; color: var(--dim); }
+.guide-why p + p { margin-top: 8px; }
+.guide-tabs { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font-size: 0.9rem; }
+.guide-tabs::before { content: "Steps for:"; color: var(--dim); margin-right: 4px; }
+.guide-tabs button {
+  background: transparent; border: 1px solid var(--line); color: var(--dim); border-radius: 999px; padding: 5px 14px; font: inherit; cursor: pointer;
+}
+.guide-tabs button[aria-pressed="true"] { border-color: var(--accent); color: #fff; background: rgba(90, 176, 255, 0.12); }
+.guide-ok { align-self: flex-end; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.9em; overflow-wrap: anywhere; }
+@media (max-width: 560px) { .guide-body { padding: 24px 20px 22px; } }
+.guide-body section { padding: 0; }
