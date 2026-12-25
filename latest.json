@@ -1,0 +1,33 @@
+{
+  "version": "0.9.0",
+  "date": "2026-12-25",
+  "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
+  "notes": [
+    "The first public version of Overture: free, no account, no ads",
+    "A guided tour that teaches you everything in short chapters (Help > Tutorial)",
+    "Beat Maker, Piano Roll, recording with takes, a Mixer and one-click mastering",
+    "Effects you can see: a visual EQ and a picture on every Overture effect",
+    "The Visualizer and Share a snippet: turn your song into a video",
+    "Overture can now tell you when a new version is out, and update itself"
+  ],
+  "downloads": {
+    "windows": {
+      "file": "Overture-0.9.0-Setup.exe",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.9.0/Overture-0.9.0-Setup.exe",
+      "sha256": "63d689d0b3f278d9272972d61e7f39c513de3929f1bd79990d863849926da6fc",
+      "size": 6134865
+    },
+    "mac": {
+      "file": "Overture-0.9.0.dmg",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.9.0/Overture-0.9.0.dmg",
+      "sha256": "5442dfc4af6cd0c0d70dc629b0f8f5e6ac504416b2dc8c49e291dc0e74aff069",
+      "size": 12108276
+    },
+    "linux": {
+      "file": "Overture-0.9.0-x86_64.AppImage",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.9.0/Overture-0.9.0-x86_64.AppImage",
+      "sha256": "94fc8a4f4e7dbb21f6a7e7edd7cdc90c462d8ca6e383ca8f3d999137d6a927a8",
+      "size": 12765688
+    }
+  }
+}
