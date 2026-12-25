@@ -1,30 +1,34 @@
 {
-  "version": "0.9.2",
+  "version": "0.10.0",
   "date": "2026-12-25",
   "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
   "notes": [
-    "Mac and Linux: video now works in one click. The first time you use a video feature, Overture offers to fetch its free video helper (ffmpeg) for you",
-    "Clearer messages when video needs that helper, with exact steps if you'd rather install it yourself",
-    "Fixed an occasional crash when starting a new song, opening a song or finishing the tutorial tour"
+    "Effects that sit inside your mix: the Reverb, Delay, Compressor, Chorus, Saturator and Distortion each come in several characters (a hall, a plate, tape echo, a gentle glue compressor and more). Hover over a character to hear what it's for",
+    "New on the Reverb and Delay: Duck, which lets the effect step back while your part plays and bloom in the gaps. Plus Pre-delay on the Reverb and Ping-pong on the Delay",
+    "New effect, Overture Formant: make a voice bigger and deeper or smaller and younger, singing the very same notes. It also fixes samples that sound like chipmunks after being pitched up",
+    "Pitch Editor: a new Formant lane, to draw the voice's character over time",
+    "Version history: Overture keeps a version of your song every time you save. File > Version history takes you back to any of them, and Ctrl+Z undoes going back",
+    "Fixed: lines drawn in the Pitch Editor (Wobble, Vibrato) are kept when you open a song again",
+    "Songs made before this version sound exactly as they did (their effects open as Classic)"
   ],
   "downloads": {
     "windows": {
-      "file": "Overture-0.9.2-Setup.exe",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.9.2/Overture-0.9.2-Setup.exe",
-      "sha256": "63dd22a403c60d69909e725a43f1a06781a591c83e8a1b07f9b014fe7dcfdf05",
-      "size": 6140909
+      "file": "Overture-0.10.0-Setup.exe",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.10.0/Overture-0.10.0-Setup.exe",
+      "sha256": "0a5e6d2ff782cf9268c0b0df8d2b0adf9ed9d204b88ac30115bf061be437a086",
+      "size": 6208113
     },
     "mac": {
-      "file": "Overture-0.9.2.dmg",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.9.2/Overture-0.9.2.dmg",
-      "sha256": "dd452de0fb5380618c90d361c77cfb846397bb6850247496fc42102f32c106a1",
-      "size": 12198197
+      "file": "Overture-0.10.0.dmg",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.10.0/Overture-0.10.0.dmg",
+      "sha256": "333aa27068485382aad47ced9a101f59200ed14b7eb311be33b077ca0aedc40b",
+      "size": 12454678
     },
     "linux": {
-      "file": "Overture-0.9.2-x86_64.AppImage",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.9.2/Overture-0.9.2-x86_64.AppImage",
-      "sha256": "bac5d41951d86d9dd360219313cf3a31d5152c49ba5abb8cbf276505c1927829",
-      "size": 12777976
+      "file": "Overture-0.10.0-x86_64.AppImage",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.10.0/Overture-0.10.0-x86_64.AppImage",
+      "sha256": "af9fbd38577ff1d7e00725ff2caea7c607bb5fdeebd91c909bc235a2511f5906",
+      "size": 12863992
     }
   }
 }
