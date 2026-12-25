@@ -1,5 +1,34 @@
 [
   {
+    "version": "0.9.1",
+    "date": "2026-12-25",
+    "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
+    "notes": [
+      "Mac: Overture now opens properly on Apple Silicon Macs (M1 and newer)",
+      "Clearer steps on the website for opening Overture the first time on a Mac"
+    ],
+    "downloads": {
+      "windows": {
+        "file": "Overture-0.9.1-Setup.exe",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.9.1/Overture-0.9.1-Setup.exe",
+        "sha256": "07e1d2f76477cba67a1c617a3ed8ed6f64c7b9ab228eb1799ca8f217d66eacf0",
+        "size": 6134640
+      },
+      "mac": {
+        "file": "Overture-0.9.1.dmg",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.9.1/Overture-0.9.1.dmg",
+        "sha256": "373b1714057242f02652d21b6622aeb7a4b622b0dac0fb5435a8fe41cf121c41",
+        "size": 12164295
+      },
+      "linux": {
+        "file": "Overture-0.9.1-x86_64.AppImage",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.9.1/Overture-0.9.1-x86_64.AppImage",
+        "sha256": "d17fe7ae9259d78cd59b3841725970473bbc7fcfd6962c2ec0633a3a4680f60b",
+        "size": 12761592
+      }
+    }
+  },
+  {
     "version": "0.9.0",
     "date": "2026-12-25",
     "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
