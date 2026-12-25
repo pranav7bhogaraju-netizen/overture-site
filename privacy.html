@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy - Overture</title>
+<meta name="description" content="What Overture and this website do and do not collect.">
+<meta name="theme-color" content="#07090f">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="img/icon-192.png" alt="" width="30" height="30">Overture</a>
+    <nav aria-label="Sections">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#trust">Is it safe?</a>
+      <a href="index.html#faq">Questions</a>
+    </nav>
+    <a class="btn" href="index.html#download">Download free</a>
+  </div>
+</header>
+<main class="page" id="main">
+  <div class="wrap">
+    <span class="eyebrow">Privacy</span>
+    <h1>Overture doesn't collect anything about you.</h1>
+    <p class="muted">The short version: no account, no analytics, no ads, no tracking, and your music never leaves your computer unless you send it somewhere yourself.</p>
+
+    <h2>In the app</h2>
+    <p>Overture has no account and no analytics. It doesn't record what you do, which buttons you press, or anything about your songs. Your projects, recordings, exports and settings are saved only on your computer, in the <em>Overture</em> folder in your Documents and in Overture's settings file.</p>
+    <p>Overture connects to the internet in only these cases:</p>
+    <ul>
+      <li><strong>Checking for a new version.</strong> When it opens, Overture downloads one small file (<code>latest.json</code>) from this website that says what the newest version is. Nothing about you or your computer is sent, apart from what every internet request carries (your IP address, and that the request came from Overture). You can turn this off in <em>Options &gt; Check for new versions when Overture opens</em>, and check by hand from <em>Help &gt; Check for updates</em>.</li>
+      <li><strong>Downloading an update</strong>, only when you click <em>Update now</em>. The file comes from this website's GitHub Releases page and is checked against its published SHA-256 fingerprint before it's installed.</li>
+      <li><strong>Searching Freesound</strong>, only if you add your own Freesound key and search. Your search words go to <a href="https://freesound.org">freesound.org</a>, under Freesound's own privacy policy.</li>
+      <li><strong>Splitting a song into parts</strong>: the first time you do this, Overture downloads the splitting model (about 84 MB) from Hugging Face. The song itself is split on your computer and is never uploaded.</li>
+    </ul>
+
+    <h2>On this website</h2>
+    <p>This website has no cookies, no analytics, no ads and no tracking scripts. It is hosted on GitHub Pages and the downloads come from GitHub Releases. Like any web host, GitHub keeps standard server logs (such as IP addresses) for security; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+
+    <h2>Changes</h2>
+    <p>If this ever changes, this page will say so before it happens, and anything new will be something you can turn off.</p>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <div>&copy; <span data-year>2026</span> Overture. Free to download and use.</div>
+    <nav aria-label="More">
+      <a href="versions.html">All versions</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="credits.html">Credits and licences</a>
+      <a href="#" data-repo="/issues">Report a problem</a>
+    </nav>
+  </div>
+</footer>
+<script src="config.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
