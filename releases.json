@@ -1,5 +1,35 @@
 [
   {
+    "version": "0.9.2",
+    "date": "2026-12-25",
+    "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
+    "notes": [
+      "Mac and Linux: video now works in one click. The first time you use a video feature, Overture offers to fetch its free video helper (ffmpeg) for you",
+      "Clearer messages when video needs that helper, with exact steps if you'd rather install it yourself",
+      "Fixed an occasional crash when starting a new song, opening a song or finishing the tutorial tour"
+    ],
+    "downloads": {
+      "windows": {
+        "file": "Overture-0.9.2-Setup.exe",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.9.2/Overture-0.9.2-Setup.exe",
+        "sha256": "63dd22a403c60d69909e725a43f1a06781a591c83e8a1b07f9b014fe7dcfdf05",
+        "size": 6140909
+      },
+      "mac": {
+        "file": "Overture-0.9.2.dmg",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.9.2/Overture-0.9.2.dmg",
+        "sha256": "dd452de0fb5380618c90d361c77cfb846397bb6850247496fc42102f32c106a1",
+        "size": 12198197
+      },
+      "linux": {
+        "file": "Overture-0.9.2-x86_64.AppImage",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.9.2/Overture-0.9.2-x86_64.AppImage",
+        "sha256": "bac5d41951d86d9dd360219313cf3a31d5152c49ba5abb8cbf276505c1927829",
+        "size": 12777976
+      }
+    }
+  },
+  {
     "version": "0.9.1",
     "date": "2026-12-25",
     "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
