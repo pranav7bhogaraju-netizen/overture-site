@@ -44,6 +44,10 @@
   });
 
   function fill(latest) {
+    all("[data-file]").forEach(function (el) {
+      var d = latest.downloads && latest.downloads[el.getAttribute("data-file")];
+      if (d) el.textContent = d.file;
+    });
     all("[data-version]").forEach(function (el) { el.textContent = latest.version; });
     all("[data-date]").forEach(function (el) { el.textContent = niceDate(latest.date); });
     var notes = document.getElementById("notes");
@@ -129,6 +133,35 @@
         });
       })
       .catch(function () { list.innerHTML = "<p class='muted'>The first version is on its way. Check back soon!</p>"; });
+  }
+
+
+  // ---- What to expect when you open it: shown when you download, or from "See how" ----
+  var dialog = document.getElementById("guide");
+  function showGuide(which, started) {
+    if (!dialog) return;
+    var shown = which === "auto" || !which ? (os === "phone" ? "windows" : os) : which;
+    all("[data-guide-os]").forEach(function (sec) { sec.hidden = sec.getAttribute("data-guide-os") !== shown; });
+    all("[data-guide-tab]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-guide-tab") === shown ? "true" : "false"); });
+    var note = dialog.querySelector(".guide-started");
+    if (note) note.hidden = !started;
+    if (typeof dialog.showModal === "function") { if (!dialog.open) dialog.showModal(); }
+    else dialog.setAttribute("open", "");
+  }
+  function closeGuide() { if (!dialog) return; if (dialog.close) dialog.close(); else dialog.removeAttribute("open"); }
+  if (dialog) {
+    all("[data-guide]").forEach(function (b) { b.addEventListener("click", function () { showGuide(b.getAttribute("data-guide"), false); }); });
+    all("[data-guide-tab]").forEach(function (b) { b.addEventListener("click", function () { showGuide(b.getAttribute("data-guide-tab"), dialog.querySelector(".guide-started").hidden === false); }); });
+    dialog.querySelector(".guide-close").addEventListener("click", closeGuide);
+    dialog.querySelector(".guide-ok").addEventListener("click", closeGuide);
+    dialog.addEventListener("click", function (e) { if (e.target === dialog) closeGuide(); }); // (click outside)
+    // A real download (not "Coming soon" or a jump to the section): let it start, and show the steps alongside
+    function isFile(a) { var h = a.getAttribute("href") || ""; return h.indexOf("http") === 0 && !a.classList.contains("disabled"); }
+    all(".dl .btn").forEach(function (a) {
+      a.addEventListener("click", function () { if (isFile(a)) showGuide(a.closest(".dl").getAttribute("data-os"), true); });
+    });
+    var top = document.getElementById("main-download");
+    if (top) top.addEventListener("click", function () { if (isFile(top)) showGuide(os, true); });
   }
 
   // ---- The ring from Overture's opening, gently moving like music ----

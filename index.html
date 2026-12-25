@@ -166,7 +166,7 @@
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg>
         <div>
           <p><strong>An honest heads-up:</strong> because Overture is new, Windows or macOS may show a warning the first time you open the installer, saying it doesn't recognise it yet. That's normal for new apps from independent makers.</p>
-          <p>On Windows, choose <em>More info</em>, then <em>Run anyway</em>. On a Mac, open Overture once, then go to <em>System Settings &gt; Privacy &amp; Security</em> and choose <em>Open Anyway</em>. If you'd like to check your download first, compare its SHA-256 fingerprint with the one in the Downloads section.</p>
+          <p>On Windows, choose <em>More info</em>, then <em>Run anyway</em>. On a Mac, open Overture once, then go to <em>System Settings &gt; Privacy &amp; Security</em> and choose <em>Open Anyway</em>. When you download, Overture's website shows you the exact steps, and you can check your download against its published SHA-256 fingerprint.</p>
         </div>
       </div>
     </div>
@@ -187,6 +187,7 @@
           <p class="file">Installer</p>
           <p class="sha"></p>
           <a class="btn" href="#download">Download for Windows</a>
+          <button type="button" class="howto" data-guide="windows">Windows will ask you to confirm it. See how</button>
         </div>
         <div class="dl" data-os="mac">
           <div class="os"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg><h3>macOS</h3></div>
@@ -194,6 +195,7 @@
           <p class="file">Disk image</p>
           <p class="sha"></p>
           <a class="btn" href="#download">Download for Mac</a>
+          <button type="button" class="howto" data-guide="mac">Your Mac will ask you to confirm it. See how</button>
         </div>
         <div class="dl" data-os="linux">
           <div class="os"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="m7 9 3 2-3 2M12 14h5"/></svg><h3>Linux</h3></div>
@@ -201,6 +203,14 @@
           <p class="file">AppImage</p>
           <p class="sha"></p>
           <a class="btn" href="#download">Download for Linux</a>
+          <button type="button" class="howto" data-guide="linux">One small step before it opens. See how</button>
+        </div>
+      </div>
+      <div class="honest" id="heads-up">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg>
+        <div>
+          <p><strong>Before you open it: you'll see a warning, and that's expected.</strong> Overture is new and made by an independent developer, so Windows and macOS don't recognise it yet and ask you to confirm. It takes a couple of clicks, and it happens with most new apps from independent makers.</p>
+          <p>When you click Download, the exact steps for your computer appear. You can also <button type="button" class="linklike" data-guide="auto">see them now</button>.</p>
         </div>
       </div>
       <div class="news">
@@ -245,6 +255,53 @@
     </div>
   </section>
 </main>
+
+<dialog id="guide" aria-labelledby="guide-title">
+  <div class="guide-body">
+    <button type="button" class="guide-close" aria-label="Close">&times;</button>
+    <p class="guide-started" hidden>Your download has started.</p>
+    <h2 id="guide-title">Opening Overture for the first time</h2>
+
+    <section data-guide-os="windows">
+      <ol class="guide-steps">
+        <li><strong>Open the file you downloaded</strong> (<span class="mono" data-file="windows">Overture-Setup.exe</span>). If your browser asks whether to keep it, choose <em>Keep</em>.</li>
+        <li><strong>A blue box appears: "Windows protected your PC".</strong> This is Windows saying it hasn't seen Overture before. It isn't a virus warning.</li>
+        <li><strong>Click <em>More info</em></strong> (the small link under the message).</li>
+        <li><strong>Click <em>Run anyway</em>.</strong> The Overture installer opens. No admin password is needed.</li>
+        <li><strong>Click <em>Install</em>,</strong> and Overture opens when it's done. Next time, just open it from the Start menu.</li>
+      </ol>
+      <p class="guide-note">On some new Windows 11 computers, a setting called <em>Smart App Control</em> blocks every app that hasn't paid for a certificate, and there's no <em>Run anyway</em> button. If you see "Smart App Control blocked an app", Overture can't be installed on that computer yet, sorry.</p>
+    </section>
+
+    <section data-guide-os="mac">
+      <ol class="guide-steps">
+        <li><strong>Open the file you downloaded</strong> (<span class="mono" data-file="mac">Overture.dmg</span>) and drag Overture into the Applications folder.</li>
+        <li><strong>Open Overture from Applications.</strong> Your Mac says it <em>"could not verify Overture is free of malware"</em>, and the app doesn't open yet. Click <em>Done</em>. This is macOS saying it hasn't seen Overture before.</li>
+        <li><strong>Open <em>System Settings</em> and click <em>Privacy &amp; Security</em>.</strong></li>
+        <li><strong>Scroll down to the message about Overture and click <em>Open Anyway</em>,</strong> then enter your Mac's password.</li>
+        <li><strong>Click <em>Open</em></strong> one last time. From now on Overture opens normally.</li>
+      </ol>
+    </section>
+
+    <section data-guide-os="linux">
+      <ol class="guide-steps">
+        <li><strong>Allow the file to run:</strong> right-click <span class="mono" data-file="linux">Overture.AppImage</span>, choose <em>Properties</em>, and turn on <em>Allow executing file as program</em>. (Or in a terminal: <span class="mono">chmod +x Overture-*.AppImage</span>.)</li>
+        <li><strong>Double-click it</strong> to open Overture. There's nothing to install. Keep the file wherever you like.</li>
+      </ol>
+    </section>
+
+    <div class="guide-why">
+      <p><strong>Why the warning?</strong> Windows and macOS warn about any app they haven't seen many people install, unless its maker pays for a special certificate. Overture is free and new, so it doesn't have one yet. The warning doesn't mean anything is wrong with the file.</p>
+      <p><strong>Want to be sure?</strong> Each download's SHA-256 fingerprint is listed on the <a href="versions.html">versions page</a>. If yours matches, it's exactly the file that was published.</p>
+    </div>
+    <div class="guide-tabs" role="group" aria-label="Show the steps for">
+      <button type="button" data-guide-tab="windows">Windows</button>
+      <button type="button" data-guide-tab="mac">Mac</button>
+      <button type="button" data-guide-tab="linux">Linux</button>
+    </div>
+    <button type="button" class="btn guide-ok">Got it</button>
+  </div>
+</dialog>
 
 <footer>
   <div class="wrap">
