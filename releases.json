@@ -1,5 +1,36 @@
 [
   {
+    "version": "0.11.0",
+    "date": "2026-12-26",
+    "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
+    "notes": [
+      "The sound packs now come with Overture: 14 packs of loops and sounds are added the first time it opens, with nothing to download or add yourself",
+      "34 new instruments to play from the piano roll, all real recordings: violin, viola, cello and contrabass sections, concert and folk harp, French horn, trumpet, trombone, tuba, tenor sax, a Steinway grand, an upright piano, harpsichord, vibraphone, glockenspiel, marimba, kalimba, mbira, balafon, dan tranh, ocarina, strumstick and more. Each key plays the nearest real note",
+      "A recorded Acoustic Drum Kit on the usual drum keys, so the Beat Maker plays real drums. Repeated hits alternate between recorded takes, and a closed hi-hat stops the open one",
+      "The download is bigger (about 330 MB) because the sounds are inside it"
+    ],
+    "downloads": {
+      "windows": {
+        "file": "Overture-0.11.0-Setup.exe",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.11.0/Overture-0.11.0-Setup.exe",
+        "sha256": "74682dadb8b3d67e4039eaf39209f8553f6823da888d963b8dd10a338e4fb284",
+        "size": 331595063
+      },
+      "mac": {
+        "file": "Overture-0.11.0.dmg",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.11.0/Overture-0.11.0.dmg",
+        "sha256": "fb480b4a47dde6daf4ba388bdffecf1c4427aad94aba5b3d8f855dd2a2870c06",
+        "size": 339436412
+      },
+      "linux": {
+        "file": "Overture-0.11.0-x86_64.AppImage",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.11.0/Overture-0.11.0-x86_64.AppImage",
+        "sha256": "7bf9f8df946a3030874121a0bb865fddaf49db91f5fc8ee9b5d36432baa64e31",
+        "size": 338070008
+      }
+    }
+  },
+  {
     "version": "0.10.0",
     "date": "2026-12-25",
     "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
