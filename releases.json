@@ -1,5 +1,35 @@
 [
   {
+    "version": "0.12.0",
+    "date": "2026-12-28",
+    "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
+    "notes": [
+      "22 more real recorded instruments to play: flute, oboe, clarinet and bassoon (held and short), soprano and alto recorders, saxello, harmonica, solo violin (bowed and plucked), a Kawai grand, a Yamaha upright, an Italian harpsichord, a pipe organ, a Renaissance organ, xylophone, hand chimes, a bowed psaltery and a Tanzanian kalimba",
+      "Soft and loud playing: on 40 instruments, playing a note softly plays a real soft recording of it, so a soft piano or cello sounds soft, not just quieter",
+      "The download is bigger (about 470 MB) because there are more sounds inside it"
+    ],
+    "downloads": {
+      "windows": {
+        "file": "Overture-0.12.0-Setup.exe",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.12.0/Overture-0.12.0-Setup.exe",
+        "sha256": "ec0decb6b8b772bc44318315c0fbd40e32e00ad1dbed23d9de7dc625c1d4cf84",
+        "size": 470593944
+      },
+      "mac": {
+        "file": "Overture-0.12.0.dmg",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.12.0/Overture-0.12.0.dmg",
+        "sha256": "7772915a0e25445bf5ff7c943f0db1b2105246262d2ed3778075b7b5f1ca6c73",
+        "size": 478306955
+      },
+      "linux": {
+        "file": "Overture-0.12.0-x86_64.AppImage",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.12.0/Overture-0.12.0-x86_64.AppImage",
+        "sha256": "ce1ec057b6c126d9c8ca85aed59963705a3caed69a2d44c261017b7947fccc57",
+        "size": 476932600
+      }
+    }
+  },
+  {
     "version": "0.11.0",
     "date": "2026-12-26",
     "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
