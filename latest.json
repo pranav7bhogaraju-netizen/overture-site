@@ -1,30 +1,49 @@
 {
-  "version": "0.12.0",
+  "version": "0.13.0",
   "date": "2026-12-28",
   "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
   "notes": [
-    "22 more real recorded instruments to play: flute, oboe, clarinet and bassoon (held and short), soprano and alto recorders, saxello, harmonica, solo violin (bowed and plucked), a Kawai grand, a Yamaha upright, an Italian harpsichord, a pipe organ, a Renaissance organ, xylophone, hand chimes, a bowed psaltery and a Tanzanian kalimba",
-    "Soft and loud playing: on 40 instruments, playing a note softly plays a real soft recording of it, so a soft piano or cello sounds soft, not just quieter",
-    "The download is bigger (about 470 MB) because there are more sounds inside it"
+    "Smaller updates: from now on, when an update doesn't change the sound packs, Overture downloads only the new version of the app (about 13 MB instead of about 470 MB). Your sound packs stay as they are"
   ],
   "downloads": {
     "windows": {
-      "file": "Overture-0.12.0-Setup.exe",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.12.0/Overture-0.12.0-Setup.exe",
-      "sha256": "ec0decb6b8b772bc44318315c0fbd40e32e00ad1dbed23d9de7dc625c1d4cf84",
-      "size": 470593944
+      "file": "Overture-0.13.0-Setup.exe",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.13.0/Overture-0.13.0-Setup.exe",
+      "sha256": "0016c98d6330eb5a829026171518701e9bb229e8d637499761cf5dc22b34fe4e",
+      "size": 470592732
     },
     "mac": {
-      "file": "Overture-0.12.0.dmg",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.12.0/Overture-0.12.0.dmg",
-      "sha256": "7772915a0e25445bf5ff7c943f0db1b2105246262d2ed3778075b7b5f1ca6c73",
-      "size": 478306955
+      "file": "Overture-0.13.0.dmg",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.13.0/Overture-0.13.0.dmg",
+      "sha256": "446f1d40e1427a9a6ea1ec6a9bed5b1e55a33a6126c13366bb121d49fee29870",
+      "size": 478301166
     },
     "linux": {
-      "file": "Overture-0.12.0-x86_64.AppImage",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.12.0/Overture-0.12.0-x86_64.AppImage",
-      "sha256": "ce1ec057b6c126d9c8ca85aed59963705a3caed69a2d44c261017b7947fccc57",
-      "size": 476932600
+      "file": "Overture-0.13.0-x86_64.AppImage",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.13.0/Overture-0.13.0-x86_64.AppImage",
+      "sha256": "448686ba10446dbe7df171fb5caeca50ff8e1b5147a13c95f60d4d16a8e74eda",
+      "size": 476928504
+    }
+  },
+  "packs": "ccfe9c47217b787670c48fc8c80fbb63f53ac4c5c6a01e252102f77c878297ee",
+  "updates": {
+    "windows": {
+      "file": "Overture-0.13.0-Update.exe",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.13.0/Overture-0.13.0-Update.exe",
+      "sha256": "7870e09dc19c92b65a8e6f4f4bb996fe9c4795b668287facf7605e6bff279367",
+      "size": 6219540
+    },
+    "mac": {
+      "file": "Overture-0.13.0-Update.dmg",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.13.0/Overture-0.13.0-Update.dmg",
+      "sha256": "13aba41f26559d35722e6caf76e868d3199bd34c961f655bfe6c53db7f743f0a",
+      "size": 12506317
+    },
+    "linux": {
+      "file": "Overture-0.13.0-Update-x86_64.AppImage",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.13.0/Overture-0.13.0-Update-x86_64.AppImage",
+      "sha256": "bf8923e50748738e302f7e67232ff874358c809c33a1e93e4ef76f4f90231373",
+      "size": 12880376
     }
   }
 }
