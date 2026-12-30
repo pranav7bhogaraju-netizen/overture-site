@@ -1,5 +1,61 @@
 [
   {
+    "version": "0.14.0",
+    "date": "2026-12-30",
+    "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
+    "notes": [
+      "Many more real instruments in the sound packs: 125 to play, 122 of them recordings of real ones",
+      "Guitars and basses: electric, archtop and two hollowbody guitars, strummed power, major and minor chords, and six basses (jazz, flatwound, Killer, Bass VI, upright and electric upright)",
+      "Six drum kits: acoustic, rock, jazz, lo-fi, brush and studio",
+      "New orchestral and world instruments: harpsichords, timpani, tubular bells, tubular glockenspiel, an upright piano, tenor and bass recorders, ocarina, harmonicas, an old trombone and two thumb pianos",
+      "New ways to play the instruments you already have: staccato, vibrato, muted trumpet and horn, tremolo, spiccato and pizzicato strings, soft mallets and more",
+      "Orchestral and hand percussion to drop in: marching snare, tenor drums, cymbals, a gong, cabasa, maraca and more",
+      "20 new loops played on the new guitars, basses and drum kits",
+      "This update includes the new sound packs, so it's a bigger download (about 820 MB) the one time"
+    ],
+    "downloads": {
+      "windows": {
+        "file": "Overture-0.14.0-Setup.exe",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.14.0/Overture-0.14.0-Setup.exe",
+        "sha256": "a4154599a8e418dc7f0e4d50339a01567f924ab7a678bafaac31f05f9b12fd62",
+        "size": 828059324
+      },
+      "mac": {
+        "file": "Overture-0.14.0.dmg",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.14.0/Overture-0.14.0.dmg",
+        "sha256": "9a6dd98053137fad2411476f63b2e117ee06ba972dc03c7836d23fb6cc7e3c54",
+        "size": 835337367
+      },
+      "linux": {
+        "file": "Overture-0.14.0-x86_64.AppImage",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.14.0/Overture-0.14.0-x86_64.AppImage",
+        "sha256": "673cfa9a8679387c7ea4369cf90854caf0602baf4072db2085cdebf26803c562",
+        "size": 833931768
+      }
+    },
+    "packs": "23a34bb956f2f6876dcbf295e6785fc98885fb9f03d7799534dcb826a6c07c39",
+    "updates": {
+      "windows": {
+        "file": "Overture-0.14.0-Update.exe",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.14.0/Overture-0.14.0-Update.exe",
+        "sha256": "95bf75adbf43826ec1aab35a10f44b98c731afb3e997a5d586ebbe1876540c40",
+        "size": 6226618
+      },
+      "mac": {
+        "file": "Overture-0.14.0-Update.dmg",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.14.0/Overture-0.14.0-Update.dmg",
+        "sha256": "4d13c187d1fc1e0863d852b0bb75477482b44e4d7b559d0b8dd9a9b9513a1465",
+        "size": 12526568
+      },
+      "linux": {
+        "file": "Overture-0.14.0-Update-x86_64.AppImage",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.14.0/Overture-0.14.0-Update-x86_64.AppImage",
+        "sha256": "08a5d8255d6ad41d7cb3f24a85349bfe0141498ae533707e6402683279c27b36",
+        "size": 12888568
+      }
+    }
+  },
+  {
     "version": "0.13.0",
     "date": "2026-12-28",
     "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
