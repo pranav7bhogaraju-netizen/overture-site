@@ -1,5 +1,60 @@
 [
   {
+    "version": "0.15.0",
+    "date": "2026-12-31",
+    "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
+    "notes": [
+      "Overture Wavetable: a wavetable synth with two morphing oscillators, warps, unison, a sub and noise, a filter, envelopes and LFOs you can drag or draw, and four macros",
+      "Drag any LFO, envelope or macro onto a knob in Overture Wavetable to make it move; coloured rings show how far",
+      "Drop any sound on Overture Wavetable to play it as a wavetable",
+      "Overture Wavetable has its own effects (drive, phaser, chorus, delay, reverb, EQ and compressor) and 15 presets to start from",
+      "Six new synths, each with its own sound: Analog, Acid, FM, Grain, Vowel and Chip, with 32 presets between them",
+      "Device cards now give every knob and menu room for its words, so nothing is cut off",
+      "A small update: the sound packs are the same as in 0.14.0"
+    ],
+    "downloads": {
+      "windows": {
+        "file": "Overture-0.15.0-Setup.exe",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.15.0/Overture-0.15.0-Setup.exe",
+        "sha256": "0e002bb238793131413b03c3bdee6f1853c770cb05a29357aea4be7140a52ffb",
+        "size": 828215381
+      },
+      "mac": {
+        "file": "Overture-0.15.0.dmg",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.15.0/Overture-0.15.0.dmg",
+        "sha256": "b364882123bb98d663f3c668f1f20682f4047f5b3580721b93d39bd78ec8fe98",
+        "size": 836073064
+      },
+      "linux": {
+        "file": "Overture-0.15.0-x86_64.AppImage",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.15.0/Overture-0.15.0-x86_64.AppImage",
+        "sha256": "9b3b53a0c5749304dcec5d50ad80e1da686dc9b1f0380476143a8f2b04f2cdbe",
+        "size": 834206200
+      }
+    },
+    "packs": "23a34bb956f2f6876dcbf295e6785fc98885fb9f03d7799534dcb826a6c07c39",
+    "updates": {
+      "windows": {
+        "file": "Overture-0.15.0-Update.exe",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.15.0/Overture-0.15.0-Update.exe",
+        "sha256": "73fad9e59d6bd9a825515329b036190c5fe9e2249bb7db9891e72f9a97abd3a3",
+        "size": 6382674
+      },
+      "mac": {
+        "file": "Overture-0.15.0-Update.dmg",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.15.0/Overture-0.15.0-Update.dmg",
+        "sha256": "360bc19c4b89a22d98308ac3c06633120cbba45ecbe2d5104451806086385bc4",
+        "size": 13214092
+      },
+      "linux": {
+        "file": "Overture-0.15.0-Update-x86_64.AppImage",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.15.0/Overture-0.15.0-Update-x86_64.AppImage",
+        "sha256": "2ba71ea7b7379e43344ddb74c5f82faefa0308650e615230937cb0b999740cb9",
+        "size": 13158904
+      }
+    }
+  },
+  {
     "version": "0.14.0",
     "date": "2026-12-30",
     "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
