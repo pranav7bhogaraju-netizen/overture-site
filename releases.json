@@ -1,5 +1,56 @@
 [
   {
+    "version": "0.15.1",
+    "date": "2026-12-31",
+    "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
+    "notes": [
+      "A tidier start: the opening animation plays on its own, and setting up sounds and checking for updates wait until it's over",
+      "Overture's synths are easier to find: an \"Overture synths\" group at the top of the Instruments tab and in the Plugins tab, with the wavetable synth first",
+      "A small update: the sound packs are the same as in 0.14.0"
+    ],
+    "downloads": {
+      "windows": {
+        "file": "Overture-0.15.1-Setup.exe",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.15.1/Overture-0.15.1-Setup.exe",
+        "sha256": "e93bfe39c3f0d7bd68440fa1cd2a35aa6ff4464337549db426aa0bef4b9b3145",
+        "size": 828216277
+      },
+      "mac": {
+        "file": "Overture-0.15.1.dmg",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.15.1/Overture-0.15.1.dmg",
+        "sha256": "24fa79839504add5d9bcacf766949821eb5aa740e8476a60005abb234ed7570a",
+        "size": 836007595
+      },
+      "linux": {
+        "file": "Overture-0.15.1-x86_64.AppImage",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.15.1/Overture-0.15.1-x86_64.AppImage",
+        "sha256": "cf8625341481b6f6b76016e87456e9ee0252dfc4ba1129f8acbf7b86358b0bc6",
+        "size": 834206200
+      }
+    },
+    "packs": "23a34bb956f2f6876dcbf295e6785fc98885fb9f03d7799534dcb826a6c07c39",
+    "updates": {
+      "windows": {
+        "file": "Overture-0.15.1-Update.exe",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.15.1/Overture-0.15.1-Update.exe",
+        "sha256": "325f75f460aa019b8612d7282e5c0118c05a628cc4125e0f4a40a3afa13e5eeb",
+        "size": 6383554
+      },
+      "mac": {
+        "file": "Overture-0.15.1-Update.dmg",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.15.1/Overture-0.15.1-Update.dmg",
+        "sha256": "5d8a921dd1f85798c042aa7128d24c9e31b9ab1c4dfd61c7f91b7fc4a61df6a9",
+        "size": 13219604
+      },
+      "linux": {
+        "file": "Overture-0.15.1-Update-x86_64.AppImage",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.15.1/Overture-0.15.1-Update-x86_64.AppImage",
+        "sha256": "4e6dc685a8382b4f1350163159affba11a9b039f2c9f2435d88ea34726ef312f",
+        "size": 13158904
+      }
+    }
+  },
+  {
     "version": "0.15.0",
     "date": "2026-12-31",
     "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
