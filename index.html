@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Overture: the free music maker that teaches you as you go</title>
-<meta name="description" content="Overture is a free music maker for Windows, Mac and Linux. Make beats, write melodies, record and mix, with a guided tour that teaches you everything in minutes. No account, no ads, no tracking.">
+<meta name="description" content="Overture is a free music maker for Windows, Mac, Linux and Android. Make beats, write melodies, record and mix, with a guided tour that teaches you everything in minutes. No account, no ads, no tracking.">
 <meta name="theme-color" content="#07090f">
 <meta property="og:title" content="Overture: the free music maker that teaches you as you go">
 <meta property="og:description" content="Make beats, write melodies, record and mix. Free, no account, no ads, no tracking.">
@@ -47,7 +47,7 @@
         </a>
         <a class="btn ghost" href="#features">See what it does</a>
       </div>
-      <p class="cta-note" id="main-note">Free for Windows, Mac and Linux</p>
+      <p class="cta-note" id="main-note">Free for Windows, Mac, Linux and Android</p>
       <ul class="promises" aria-label="Promises">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Free, nothing to buy</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>No account or sign-up</li>
@@ -214,6 +214,14 @@
           <a class="btn" href="#download">Download for Linux</a>
           <button type="button" class="howto" data-guide="linux">One small step before it opens. See how</button>
         </div>
+        <div class="dl" data-os="android">
+          <div class="os"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10.5 16h3"/></svg><h3>Android</h3></div>
+          <p class="req">Android 10 or newer. Best on a tablet; on a phone, turn it sideways</p>
+          <p class="file">APK</p>
+          <p class="sha"></p>
+          <a class="btn" href="#download">Download for Android</a>
+          <button type="button" class="howto" data-guide="android">Android will ask you to allow it. See how</button>
+        </div>
       </div>
       <div class="honest" id="heads-up">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16.5v.5"/></svg>
@@ -247,6 +255,7 @@
         <details><summary>Can I release the music I make?</summary><div class="answer"><p>Yes. What you make is yours. The Overture sounds are made on your computer when it first opens and are yours to use in your music. Sounds you find through Freesound inside Overture show their own licence (and who to credit) before you use them.</p></div></details>
         <details><summary>How do updates work?</summary><div class="answer"><p>When there's a new version, Overture shows a small card with what's new. Click <em>Update now</em>: it asks you to save, downloads the new version, checks it's exactly the published file, and installs it. Your songs and settings are kept. You can also choose <em>Later</em> or <em>Skip this version</em>, or check any time from Help &gt; Check for updates.</p></div></details>
         <details><summary>Will it run on my computer?</summary><div class="answer"><p>Overture runs on Windows 10 and 11 (64-bit), macOS 11 or newer (Apple Silicon and Intel), and 64-bit Linux. Most computers from the last eight years or so are fine; splitting songs into parts is faster on newer ones.</p></div></details>
+        <details><summary>Is there a phone or tablet version?</summary><div class="answer"><p>Yes, for Android 10 or newer: download the APK above. It's the same Overture, so it's happiest on a tablet; on a phone, turn it sideways and it fits everything on the screen by drawing it smaller. Plug-ins from other makers and video need a computer. There's no iPhone or iPad version yet.</p></div></details>
         <details><summary>Can I use my own plug-ins and instruments?</summary><div class="answer"><p>Yes. Overture runs VST3 plug-ins on every computer, Audio Units on Mac, and LV2 and LADSPA on Linux, alongside its own instruments and effects.</p></div></details>
         <details><summary>Where are my songs saved, and how do I uninstall?</summary><div class="answer"><p>Your songs, recordings and sounds live in the <em>Overture</em> folder in your Documents. To uninstall on Windows, use <em>Settings &gt; Apps</em>; on a Mac, drag Overture to the Bin; on Linux, delete the AppImage. Uninstalling never deletes your Overture folder.</p></div></details>
         <details><summary>Who makes Overture?</summary><div class="answer"><p>Overture is an independent project by Pranav Krishna Bhogaraju. Found a problem or have an idea? <a href="#" data-repo="/issues">Tell us here</a>.</p></div></details>
@@ -292,6 +301,16 @@
       </ol>
     </section>
 
+    <section data-guide-os="android">
+      <ol class="guide-steps">
+        <li><strong>Open the file you downloaded</strong> (<span class="mono" data-file="android">Overture.apk</span>) from your notifications or your Downloads.</li>
+        <li><strong>Android says your browser isn't allowed to install apps.</strong> Tap <em>Settings</em>, turn on <em>Allow from this source</em>, then go back.</li>
+        <li><strong>Tap <em>Install</em>.</strong> If Play Protect says it doesn't know the app, tap <em>More details</em>, then <em>Install anyway</em>.</li>
+        <li><strong>Tap <em>Open</em>.</strong> Next time, open Overture from your apps. To update, download the new version and install it the same way: your songs are kept.</li>
+      </ol>
+      <p class="guide-note">Overture is made for a big screen, so a tablet works best. On a phone it fits everything on the screen by drawing it smaller. Plug-ins from other makers (VST3 and the like) and video only work on computers.</p>
+    </section>
+
     <section data-guide-os="linux">
       <ol class="guide-steps">
         <li><strong>Allow the file to run:</strong> right-click <span class="mono" data-file="linux">Overture.AppImage</span>, choose <em>Properties</em>, and turn on <em>Allow executing file as program</em>. (Or in a terminal: <span class="mono">chmod +x Overture-*.AppImage</span>.)</li>
@@ -307,6 +326,7 @@
       <button type="button" data-guide-tab="windows">Windows</button>
       <button type="button" data-guide-tab="mac">Mac</button>
       <button type="button" data-guide-tab="linux">Linux</button>
+      <button type="button" data-guide-tab="android">Android</button>
     </div>
     <button type="button" class="btn guide-ok">Got it</button>
   </div>

@@ -3,12 +3,13 @@
 (function () {
   "use strict";
   var site = window.OVERTURE_SITE || {};
-  var names = { windows: "Windows", mac: "macOS", linux: "Linux" };
+  var names = { windows: "Windows", mac: "macOS", linux: "Linux", android: "Android" };
 
   function detectOS() {
     var p = ((navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "").toLowerCase();
     var ua = navigator.userAgent.toLowerCase();
-    if (/iphone|ipad|android|mobile/.test(ua)) return "phone";
+    if (ua.indexOf("android") >= 0) return "android";
+    if (/iphone|ipad|mobile/.test(ua)) return "phone";
     if (p.indexOf("win") >= 0 || ua.indexOf("windows") >= 0) return "windows";
     if (p.indexOf("mac") >= 0 || ua.indexOf("mac os") >= 0) return "mac";
     if (p.indexOf("linux") >= 0 || ua.indexOf("linux") >= 0 || ua.indexOf("x11") >= 0) return "linux";
@@ -38,7 +39,7 @@
       card.classList.add("mine");
       var tag = document.createElement("span");
       tag.className = "yours";
-      tag.textContent = "Your computer";
+      tag.textContent = os === "android" ? "Your device" : "Your computer";
       card.appendChild(tag);
     }
   });
@@ -75,7 +76,7 @@
     } else if (main && os === "phone") {
       text(main.querySelector("[data-label]"), "See the downloads");
       main.href = "#download";
-      text(document.getElementById("main-note"), "Overture runs on Windows, Mac and Linux computers.");
+      text(document.getElementById("main-note"), "Overture runs on Windows, Mac and Linux computers, and on Android. There's no iPhone or iPad version yet.");
     }
   }
 
