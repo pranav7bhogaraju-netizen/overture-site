@@ -1,5 +1,61 @@
 [
   {
+    "version": "0.16.2",
+    "date": "2027-01-01",
+    "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
+    "notes": [
+      "Windows: after updating from inside Overture, it now reopens under your pinned taskbar icon instead of as a second icon",
+      "A small update: the sound packs are the same as in 0.14.0"
+    ],
+    "downloads": {
+      "windows": {
+        "file": "Overture-0.16.2-Setup.exe",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.2/Overture-0.16.2-Setup.exe",
+        "sha256": "8734d24828f88aa99532772ba30eac66a27daec4b992e40904557fc4aaab5f2d",
+        "size": 828247106
+      },
+      "mac": {
+        "file": "Overture-0.16.2.dmg",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.2/Overture-0.16.2.dmg",
+        "sha256": "b59c40bf9ce9408d79c21eac1279f6105f8dda2736a184b39034760dd1cbf4e5",
+        "size": 836113236
+      },
+      "linux": {
+        "file": "Overture-0.16.2-x86_64.AppImage",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.2/Overture-0.16.2-x86_64.AppImage",
+        "sha256": "19b2ad5056078920399c0bac4658b4a7fcfd3b63ae3eb37a9473e97ed296c7ac",
+        "size": 834263544
+      },
+      "android": {
+        "file": "Overture-0.16.2.apk",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.2/Overture-0.16.2.apk",
+        "sha256": "8c1b109c98e7ae2a95eebdae1bdca9e524a8e466d8e9c7e40ac7acf70bfe058b",
+        "size": 17166313
+      }
+    },
+    "packs": "23a34bb956f2f6876dcbf295e6785fc98885fb9f03d7799534dcb826a6c07c39",
+    "updates": {
+      "windows": {
+        "file": "Overture-0.16.2-Update.exe",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.2/Overture-0.16.2-Update.exe",
+        "sha256": "4b5fe50f942e18200fced2ca23820a3d6d53b7da56913aaa37d70335af8100c6",
+        "size": 6414376
+      },
+      "mac": {
+        "file": "Overture-0.16.2-Update.dmg",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.2/Overture-0.16.2-Update.dmg",
+        "sha256": "c08b224c67a9265c80afb65c6db8bff1d24eb3a92035b57f18fa889a46510e1e",
+        "size": 13340794
+      },
+      "linux": {
+        "file": "Overture-0.16.2-Update-x86_64.AppImage",
+        "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.2/Overture-0.16.2-Update-x86_64.AppImage",
+        "sha256": "80c18ae6331e29bf0d94ace032edede23018226732a3439af90834bba13774d8",
+        "size": 13216248
+      }
+    }
+  },
+  {
     "version": "0.16.1",
     "date": "2027-01-01",
     "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
