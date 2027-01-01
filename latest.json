@@ -1,59 +1,58 @@
 {
-  "version": "0.16.0",
+  "version": "0.16.1",
   "date": "2027-01-01",
   "page": "https://pranav7bhogaraju-netizen.github.io/overture-site/#download",
   "notes": [
-    "Draw automation by hand: pick Draw at the top right of an automation lane and paint the curve you want",
-    "13 ready-made automation shapes to stamp in, such as fade in, swell, wave, gate and pump, and repeating ones follow the beat",
-    "Bend any automation line into a curve, or make it smooth or a step (right-click a line)",
-    "Overture for Android: download the APK from the website (Android 10 or newer, best on a tablet)",
+    "Tell us what you think: Help > Send feedback lets you report a problem, share an idea or say what you like, by email or on GitHub",
+    "Now and then a small card asks how Overture is going (Later or Don't ask again; Options turns it off)",
+    "The website has the same Send feedback form on every page",
     "A small update: the sound packs are the same as in 0.14.0"
   ],
   "downloads": {
     "windows": {
-      "file": "Overture-0.16.0-Setup.exe",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.0/Overture-0.16.0-Setup.exe",
-      "sha256": "bdc121e5157311cef38a36aabc8b1792accf18028b5e96960975e42654450cba",
-      "size": 828230664
+      "file": "Overture-0.16.1-Setup.exe",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.1/Overture-0.16.1-Setup.exe",
+      "sha256": "3c6dd01b2c976451c2faaec2dbd209dbdb5f5ba15bf222ef0b272dac565c2002",
+      "size": 828245766
     },
     "mac": {
-      "file": "Overture-0.16.0.dmg",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.0/Overture-0.16.0.dmg",
-      "sha256": "bc8af820cb8ea03b2d8562b25b24b4a99be67516b5be23d3d34d2857d47de23b",
-      "size": 836083960
+      "file": "Overture-0.16.1.dmg",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.1/Overture-0.16.1.dmg",
+      "sha256": "95746355cf60c784f5de9875773a12f19331ecaf13724378c05ca840e7b32029",
+      "size": 836113215
     },
     "linux": {
-      "file": "Overture-0.16.0-x86_64.AppImage",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.0/Overture-0.16.0-x86_64.AppImage",
-      "sha256": "e8241e548c6ed1ff8a191fecfd41a8774c919088a184d7de43c07644af9d641e",
-      "size": 834226680
+      "file": "Overture-0.16.1-x86_64.AppImage",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.1/Overture-0.16.1-x86_64.AppImage",
+      "sha256": "0e0ddaffdf3abf0a3fc1f5e5841dc804908763a9d4a3cad60616830a7617bbff",
+      "size": 834263544
     },
     "android": {
-      "file": "Overture-0.16.0.apk",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.0/Overture-0.16.0.apk",
-      "sha256": "8d12ff252f93e9f3bbadf6b9f324df2643656bcf91fc9a13612fbb23bea8740a",
-      "size": 17107317
+      "file": "Overture-0.16.1.apk",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.1/Overture-0.16.1.apk",
+      "sha256": "c2863e6a9d9bc543bc9e4c1f1823d69ad5d21d2d36abf1b5863e2532f8aca408",
+      "size": 17166453
     }
   },
   "packs": "23a34bb956f2f6876dcbf295e6785fc98885fb9f03d7799534dcb826a6c07c39",
   "updates": {
     "windows": {
-      "file": "Overture-0.16.0-Update.exe",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.0/Overture-0.16.0-Update.exe",
-      "sha256": "81101381a30f401eba533e4ff3581fd36d04746127fadccf934c0b13a7f8f5cd",
-      "size": 6397957
+      "file": "Overture-0.16.1-Update.exe",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.1/Overture-0.16.1-Update.exe",
+      "sha256": "a5e6733ea5dfbf0f2972ffac3285ad5c2383ae2aec7d5ba915da922dc69d7331",
+      "size": 6413043
     },
     "mac": {
-      "file": "Overture-0.16.0-Update.dmg",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.0/Overture-0.16.0-Update.dmg",
-      "sha256": "d239091ffa006b47ec42df215039e0eacf37253296ee8a0b103a614589f6303c",
-      "size": 13278191
+      "file": "Overture-0.16.1-Update.dmg",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.1/Overture-0.16.1-Update.dmg",
+      "sha256": "9b378601a21215ef3a6eb66370cc82d14e2af0b0b7b52ccd574688424b101e78",
+      "size": 13339538
     },
     "linux": {
-      "file": "Overture-0.16.0-Update-x86_64.AppImage",
-      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.0/Overture-0.16.0-Update-x86_64.AppImage",
-      "sha256": "4abda35e2a8c14e78b03f3f787fd94c7400e85b8603afabd93b4b593c11b5ba2",
-      "size": 13183480
+      "file": "Overture-0.16.1-Update-x86_64.AppImage",
+      "url": "https://github.com/pranav7bhogaraju-netizen/overture-site/releases/download/v0.16.1/Overture-0.16.1-Update-x86_64.AppImage",
+      "sha256": "8e7adc41fe26ec180d125cda1d09c5edcaa468a40d70d71393b3cd518412f3bf",
+      "size": 13216248
     }
   }
 }

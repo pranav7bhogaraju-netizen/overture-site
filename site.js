@@ -231,6 +231,100 @@
       requestAnimationFrame(frame);
     })(start);
   }
+  // ---- Send feedback: the same form as Overture's Help > Send feedback, on every page ----
+  (function feedback() {
+    var links = all("[data-feedback]");
+    if (!links.length || !site.repo || typeof HTMLDialogElement === "undefined") return; // (the links then go straight to GitHub)
+    var hasEmail = (site.feedbackEmail || "").indexOf("@") > 0;
+    var kinds = [
+      { tag: "Problem", label: "Something's wrong", prompt: "What happened, and what did you expect? If you can, say what you clicked just before." },
+      { tag: "Idea", label: "An idea", prompt: "What would you like Overture to do, or do differently?" },
+      { tag: "Liked", label: "Something I like", prompt: "What's working well for you? (It helps to know what not to change.)" }
+    ];
+    var d = document.createElement("dialog");
+    d.id = "feedback";
+    d.setAttribute("aria-labelledby", "fb-title");
+    d.innerHTML =
+      '<div class="guide-body">' +
+      '<button type="button" class="guide-close" aria-label="Close">&times;</button>' +
+      '<h2 id="fb-title">Tell us what you think</h2>' +
+      '<p class="fb-small">Overture is made by one person, and what you say decides what gets fixed and added next. ' +
+      'Nothing is sent until you press Submit or Send in the page or email that opens.</p>' +
+      '<div class="fb-kinds" role="group" aria-label="What is it about?"></div>' +
+      '<textarea id="fb-text" aria-label="Your message"></textarea>' +
+      '<label class="fb-details"><input type="checkbox" id="fb-details" checked> <span>Add which system and browser you\'re on (it helps with problems; nothing personal)</span></label>' +
+      '<div class="fb-actions">' +
+      '<button type="button" class="btn ghost fb-cancel">Cancel</button>' +
+      '<button type="button" class="btn ' + (hasEmail ? "ghost " : "") + 'fb-github" title="Posts are public, so others can add to them and you\'ll see replies. You need a free GitHub account to press Submit.">Post on GitHub</button>' +
+      (hasEmail ? '<button type="button" class="btn fb-email" title="Opens your email app, addressed to Overture\'s feedback inbox. Only we see it.">Send by email</button>' : "") +
+      '</div></div>';
+    document.body.appendChild(d);
+    var text = d.querySelector("#fb-text"), box = d.querySelector(".fb-kinds"), kind = kinds[0];
+    kinds.forEach(function (k) {
+      var b = document.createElement("button");
+      b.type = "button"; b.textContent = k.label;
+      b.addEventListener("click", function () { setKind(k); });
+      k.button = b; box.appendChild(b);
+    });
+    function setKind(k) {
+      kind = k;
+      kinds.forEach(function (x) { x.button.setAttribute("aria-pressed", x === k ? "true" : "false"); });
+      text.placeholder = k.prompt;
+    }
+    function enable() {
+      var any = text.value.trim().length > 0;
+      all("#feedback .fb-github, #feedback .fb-email").forEach(function (b) { b.disabled = !any; });
+    }
+    function title() {
+      var first = text.value.trim().split("\n")[0].trim();
+      if (first.length > 70) first = first.slice(0, 67).trim() + "...";
+      return "[" + kind.tag + "] " + (first || "Feedback");
+    }
+    function body() {
+      var b = text.value.trim();
+      if (b.length > 5000) b = b.slice(0, 5000) + "\n\n[The rest didn't fit in the link: please paste it in]";
+      if (d.querySelector("#fb-details").checked)
+        b += "\n\n---\nFrom the website. System: " + (names[os] || os) + ". Browser: " + navigator.userAgent;
+      return b + "\n\n(Sent from the Overture website)";
+    }
+    function sent(how) {
+      d.close();
+      text.value = ""; enable();
+      alertBox(how === "email" ? "Your email app has your message ready: press Send there. Thank you!"
+                               : "GitHub has your message ready in the new tab: check it, then press Submit new issue. Thank you!");
+    }
+    function alertBox(msg) {
+      var t = document.getElementById("fb-toast");
+      if (!t) {
+        t = document.createElement("div"); t.id = "fb-toast"; t.setAttribute("role", "status");
+        t.style.cssText = "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);max-width:min(560px,calc(100vw - 32px));" +
+          "background:var(--panel);border:1px solid var(--accent);border-radius:14px;padding:14px 18px;z-index:50;box-shadow:0 20px 60px rgba(0,0,0,.5)";
+        document.body.appendChild(t);
+      }
+      t.textContent = msg; t.hidden = false;
+      clearTimeout(alertBox.timer);
+      alertBox.timer = setTimeout(function () { t.hidden = true; }, 9000);
+    }
+    d.querySelector(".fb-github").addEventListener("click", function () {
+      window.open("https://github.com/" + site.repo + "/issues/new?title=" + encodeURIComponent(title()) + "&body=" + encodeURIComponent(body()), "_blank", "noopener");
+      sent("github");
+    });
+    var mail = d.querySelector(".fb-email");
+    if (mail) mail.addEventListener("click", function () {
+      location.href = "mailto:" + site.feedbackEmail + "?subject=" + encodeURIComponent("Overture: " + title()) + "&body=" + encodeURIComponent(body());
+      sent("email");
+    });
+    function close() { d.close(); }
+    d.querySelector(".guide-close").addEventListener("click", close);
+    d.querySelector(".fb-cancel").addEventListener("click", close);
+    d.addEventListener("click", function (e) { if (e.target === d) close(); });
+    text.addEventListener("input", enable);
+    setKind(kinds[0]); enable();
+    links.forEach(function (a) {
+      a.addEventListener("click", function (e) { e.preventDefault(); d.showModal(); text.focus(); });
+    });
+  })();
+
   ring(document.getElementById("hero-ring"), { radius: 0.2, centreY: 0.23, alpha: 0.16, ring: 0.1, sparks: 70, glow: 1.2 });
   ring(document.getElementById("final-ring"), { radius: 0.26, alpha: 0.85, ring: 0.9, bars: 72, sparks: 0, glow: 1, fit: true });
 })();
